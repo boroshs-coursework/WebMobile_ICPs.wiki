@@ -1,10 +1,5 @@
 Video Link - 
 
-8. Create a branch for your repo and make a pull request
-9. Create an issue and describe your pull request
-10. Sync both local repositories with the source and documentation folders with the remote
-repository.
-
 ### STEP 1
 I went to https://www.jetbrains.com/ and signed up for an account with a university email to get a license for educational use of many of their softwares, including WebStorm, which I downloaded to my local machine.
 ![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/1.png)
