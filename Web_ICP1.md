@@ -25,44 +25,44 @@ I added at least a file/directory/README.md to each folder so that they were not
 <br/><br/>
 
 (STEP 4) In the Web_ICP1/Source folder, I created an HTML document named "index.html" with the touch command on CLI.
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/4.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/4.png)
 <br/><br/>
 
 (STEP 3) I put my screenshots into the Web_ICP1/Documentation folder on my local machine. I used the commands git add, git commit, and git push to synch all the local repo changes to the remote repo.
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/5.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/5.png)
 
 ### STEP 7
 I forked the repo https://github.com/angular/angular to my Github boroshs.
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/7.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/7.png)
 <br/><br/>
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/7.1.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/7.1.png)
 
 ***
 
 ### STEP 8
 I made a branch brICP1 of Web_ICP1.
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/8.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/8.png)
 <br/><br/>
 
 I cloned another local repo and named it Branch. I used the command git checkout to switch branches.
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/8.1.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/8.1.png)
 <br/><br/>
 
 I added more screenshots to Branch/../Web_ICP1/Documentation and pushed those changes to brICP1. I made a pull request to merge the screenshots in brICP1 with WebMobile_ICPs/master branch.
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/8.2.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/8.2.png)
 
 ***
 
 ### STEP 9
 I made an issue to describe the pull request, which was brICP1 and master need to merged because "Branch has screeenshots that master does not". I linked the pull request to the issue.
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/9.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/9.png)
 
 ***
 
 ### STEP 10
 I accepted the pull request, merged the branches, and closed the issue. I switched branches in the Branch local repo to master and used command git pull to synch it with remote master repo.
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/10.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/10.png)
 <br/><br/>
 
 In the WebMobile_ICPs local repo, I used command git pull to synch it with remote master repo.
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/10.1.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP1/Documentation/10.1.png)
