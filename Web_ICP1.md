@@ -1,4 +1,4 @@
-Video Link - 
+Video Link - https://youtu.be/284eM7qUa-M
 
 ### STEP 1
 I went to https://www.jetbrains.com/ and signed up for an account with a university email to get a license for educational use of many of their softwares, including WebStorm, which I downloaded to my local machine.
