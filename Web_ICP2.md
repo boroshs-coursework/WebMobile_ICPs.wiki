@@ -1,4 +1,4 @@
-Video Link - https://youtu.be/
+Video Link - https://youtu.be/wy8WmhxVRac
 
 ### Before Starting Tasks & After Task Completion
 I created a directory for Web_ICP2 on my local machine in my WebMobile_ICPs/Fall2020_Web repo. I add the files and screenshots to complete the following tasks. Then, I added/committed/pushed all my changes on my local repo to my remote repo.
