@@ -1,81 +1,53 @@
-Video Link - https://youtu.be/284eM7qUa-M
+Video Link - https://youtu.be/
 
-### STEP 1
-I went to https://www.jetbrains.com/ and signed up for an account with a university email to get a license for educational use of many of their softwares, including WebStorm, which I downloaded to my local machine.
+### Before Starting Tasks & After Task Completion
+I created a directory for Web_ICP2 on my local machine in my WebMobile_ICPs/Fall2020_Web repo. I add the files and screenshots to complete the following tasks. Then, I added/committed/pushed all my changes on my local repo to my remote repo.
 
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/1.png)
-
-***
-
-### STEP 2
-I signed up for a free account on https://github.com/. I created a remote repository, WebMobile_ICPs, on the website. I used the web URL, https://github.com/boroshs/WebMobile_ICPs.git, to clone it to my local machine on a CLI using the command git clone. Using mkdir command, I made the folders Fall2020_Web and Fall2020_Mobile in WebMobile_ICPs on my local repo.
-
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/2.png)
-<br/><br/>
-
-I made a folder Web_ICP1 in Fall2020_Web. In Web_ICP1, I created 2 directories Source and Documentation.
-
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/2.1.png)
-<br/><br/>
-
-I added at least a file/directory/README.md to each folder so that they were not empty.
-
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/2.2.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/directory.png)
 
 ***
 
-### STEPs 3, 4, 5, & 6
-(STEPs 5 & 6) I summarized my activities for this ICP in local repo Web_ICP2/README.md and elaborated on them in this Wiki page.
+### HTML Task
+I created a simple HTML page that used several different inline and block elements, lists, images, video, and other tags.
+
+Here is the code in /Source/HTMLtask/index.html for the page.
+
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/html1.png)
 <br/><br/>
 
-(STEP 4) In the Web_ICP1/Source folder, I created an HTML document named "index.html" with the touch command on CLI.
+Here is a zoomed out screenshot of index.html shown in a browser window.
 
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/4.png)
-<br/><br/>
-
-(STEP 3) I put my screenshots into the Web_ICP1/Documentation folder on my local machine. I used the commands git add, git commit, and git push to synch all the local repo changes to the remote repo.
-
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/5.png)
-
-### STEP 7
-I forked the repo https://github.com/angular/angular to my Github boroshs.
-
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/7.png)
-<br/><br/>
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/7.1.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/html1.2.png)
 
 ***
 
-### STEP 8
-I made a branch brICP1 of Web_ICP1.
+### CSS Task 1
+I copied the give source code to my folders: /Source/CSStask1/index.html and /Source/CSStask1/style.css. I added the notification icon and profile image to the navigation bar at the top, and I also added the recent links below the search bar. Each image leads to github.com.
 
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/8.png)
+This is the code for the nav bar changes.
+
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/css1.png)
 <br/><br/>
 
-I cloned another local repo and named it Branch. I used the command git checkout to switch branches.
+This is the code for the recent pages links below the search bar. I used CSS grid to achieve it.
 
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/8.1.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/css1.2.png)
 <br/><br/>
 
-I added more screenshots to Branch/../Web_ICP1/Documentation and pushed those changes to brICP1. I made a pull request to merge the screenshots in brICP1 with WebMobile_ICPs/master branch.
+This is the resulting webpage.
 
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/8.2.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/css1.3.png)
 
 ***
 
-### STEP 9
-I made an issue to describe the pull request, which was brICP1 and master need to merged because "Branch has screeenshots that master does not". I linked the pull request to the issue.
+### CSS Task 2
+In this task, I created a index.html and style.css in /Source/CSStask2, in order to create a cube in the center of the page that had a grid of differently-colored div elements. I achieved this using CSS grid.
 
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/9.png)
+This is the code for the cube-shaped color grid using div, span and CSS grid.
 
-***
-
-### STEP 10
-I accepted the pull request, merged the branches, and closed the issue. I switched branches in the Branch local repo to master and used command git pull to synch it with remote master repo.
-
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/10.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/css2.png)
 <br/><br/>
 
-In the WebMobile_ICPs local repo, I used command git pull to synch it with remote master repo.
+This is the resulting webpage.
 
-![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/10.1.png)
+![](https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP2/Documentation/css2.2.png)
