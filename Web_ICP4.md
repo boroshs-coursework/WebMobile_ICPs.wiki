@@ -1,45 +1,18 @@
- * What you learned in the ICP 
- * ICP description what was the task you were performing 
- * Challenges that you faced
- * Screen shots that shows the successful execution of each required step of your code
- * Out put file link if applicable 
- * Video link (YouTube or any other publicly available video platform) 
- * Any inside about the data or the ICP in general
+Video Link - https://youtu.be/DFJvwJzGPC0
 ***
 
-Video Link - https://youtu.be/
-***
-
-# PART1: TITLE
+# PART1: HOVER
 #
-Description.
+In this portion, Javascript was used in the upDate function to select elements by the preview class so that whenever the mouse would hover over these elements, the inner html text of the main big element with id image would be changed and the background image url would also be changed. This is marked in red.
+For the unDo function, when the mouse was no longer on the preview class elements, the main big element with id image would have its inner html changed back to the original text and the background image url would go back to being empty.
 #
-<img src="https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/1.png" width="200" height="400"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/1.png"/><br/>
+#
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/2.png"/><br/>
 ***
 
 # PART2: TITLE
 #
 Description.
 #
-<img src="https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/1.png" width="200" height="400"/><br/>
-***
-
-# PART3: TITLE
-#
-Description.
-#
-<img src="https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/1.png" width="200" height="400"/><br/>
-***
-
-# PART4: TITLE
-#
-Description.
-#
-<img src="https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/1.png" width="200" height="400"/><br/>
-***
-
-# PART5: TITLE
-#
-Description.
-#
-<img src="https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/1.png" width="200" height="400"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/3.png"/><br/>
