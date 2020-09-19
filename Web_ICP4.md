@@ -16,6 +16,14 @@ Here, it is shown that when you hover your mouse over each image, the text and i
 
 # PART2: TITLE
 #
-This is the code for the search bar that would take a input as a github id and, if it exists, retrieve and print the GitHub information using the API. In this code, first, after the event of the enter button being pressed in the search bar element happens, the getGithubInfo function is called. 
+In the given code for the search bar, it would take a input as a github id and, if it exists, retrieve and print the GitHub information using the API. In this code, first, after the event of the enter button being pressed in the search bar element happens, the getGithubInfo function is called. This function that was written sends a get request and returns that response back to the event function. I found this difficult for a little bit because I kept trying to do it asynchronously and was confused about how to return a value. Most examples are asynchronous and I forgot to change the variable in the open function.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/3.png"/><br/>
+
+Using the returned object which is parsed into JSON, it the username value exists in the JSON, the noSuchUser function is called. It clears any elements in the three ones that require attention under id profile element, h2, class avatar, and class information. Then, tt produces the following two images in a fade in, fade out animation.
+#
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/4.png"/><br/>
+#
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/5.png"/><br/>
+#
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/6.png"/><br/>
