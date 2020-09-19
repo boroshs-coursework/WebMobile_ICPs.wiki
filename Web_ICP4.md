@@ -3,13 +3,13 @@ Video Link - https://youtu.be/DFJvwJzGPC0
 
 # PART1: HOVER
 #
-In this portion, Javascript was used in the upDate function to select elements by the preview class so that whenever the mouse would hover over these elements, the inner html text of the main big element with id image would be changed and the background image url would also be changed. This is marked in red.
+In this portion, Javascript was used to change one image to a different, preview image that the mouse was hovering over. Elements of the preview class (the smaller images) called upDate with the preview object (this) whenever the mouse would hover over these elements. In the upDate function, the inner html text and the background image url of the element with id image would be changed to values of the preview image. This is marked in red in the code.
 
-For the unDo function, when the mouse was no longer on the preview class elements, the main big element with id image would have its inner html changed back to the original text and the background image url would go back to being empty. Both of these were not difficult functions and demonstrated how to deal with Javascript objects.
+Next, the unDo funcion was called when the mouse was no longer detected over the preview class elements. unDo would change, in the id image element, the inner html back to the original text and the background image url back to being empty. This is marked in yellow in the code. Both of these were not difficult functions and demonstrated how to deal with Javascript objects.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/1.png"/><br/>
 
-Here, it is shown that when you hover your mouse over each image, the text and image is changed in the big image. Also, the big image goes back to normal when the mouse is elsewhere.
+Here, it is shown that when you hover your mouse over each preview image, the text and image is changed in the preview box. Also, the big preview box goes back to normal when the mouse is elsewhere.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/2.png"/><br/>
 ***
