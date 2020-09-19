@@ -20,10 +20,12 @@ In the given code for the search bar, it would take a input as a github id and, 
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/3.png"/><br/>
 
-Using the returned object which is parsed into JSON, it the username value exists in the JSON, the noSuchUser function is called. It clears any elements in the three ones that require attention under id profile element, h2, class avatar, and class information. Then, tt produces the following two images in a fade in, fade out animation.
+Using the returned object which is parsed into JSON, it the username value exists in the JSON, the noSuchUser function is called. It clears any elements in the three ones that require attention under id profile element, h2, class avatar, and class information. Then, it produces the following two visuals in a fade in, fade out animation.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/4.png"/><br/>
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/5.png"/><br/>
+
+Finally, if username value exists in the JSON object, the showUser function is called and is passed the object. The API is used to access the different elements, name, id, avatar_url, and http_url.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/6.png"/><br/>
