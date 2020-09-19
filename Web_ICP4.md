@@ -26,6 +26,6 @@ Using the returned object which is parsed into JSON, it the username value exist
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/5.png"/><br/>
 
-Finally, if username value exists in the JSON object, the showUser function is called and is passed the object. The API is used to access the different elements, name, id, avatar_url, and http_url. Some elements like a picure in the class avatar element and a link in the class information element were added. Finally, before running the code to post the information, clearSearch function was used
+Finally, if username value exists in the JSON object, the showUser function is called and is passed the object. The API is used to access the different elements, name, id, avatar_url, and http_url. Some elements like a picure in the class avatar element and a link in the class information element were added. Finally, before running the code to post the information, clearSearch function was used to empty/clear the places where these changes were added if an image was detected. Otherwise, searching for valid github users would keeping adding and adding pictures, names, links, and ids to the page.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/6.png"/><br/>
