@@ -1,9 +1,11 @@
-Video Link - https://youtu.be/DFJvwJzGPC0
+Video Link - https://youtu.be/
 ***
 
 # PART1: HOVER
 #
-In this portion, Javascript was used to change one image to a different, preview image that the mouse was hovering over. Elements of the preview class (the smaller images) called upDate with the preview object (this) whenever the mouse would hover over these elements. In the upDate function, the inner html text and the background image url of the element with id image would be changed to values of the preview image. This is marked in red in the code.
+In this portion, Javascript was used to change one image to a different, preview image that the mouse was hovering over.
+
+Elements of the preview class (the smaller images) called upDate with the preview object (this) whenever the mouse would hover over these elements. In the upDate function, the inner html text and the background image url of the element with id image would be changed to values of the preview image. This is marked in red in the code.
 
 Next, the unDo funcion was called when the mouse was no longer detected over the preview class elements. unDo would change, in the id image element, the inner html back to the original text and the background image url back to being empty. This is marked in yellow in the code. Both of these were not difficult functions and demonstrated how to deal with Javascript objects.
 #
@@ -14,13 +16,17 @@ Here, it is shown that when you hover your mouse over each preview image, the te
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/2.png"/><br/>
 ***
 
-# PART2: TITLE
+# PART2: GITHUB USER FINDER
 #
-In the given code for the search bar, it would take a input as a github id and, if it exists, retrieve and print the GitHub information using the API. In this code, first, after the event of the enter button being pressed in the search bar element happens, the getGithubInfo function is called. This function that was written sends a get request and returns that response back to the event function. I found this difficult for a little bit because I kept trying to do it asynchronously and was confused about how to return a value. Most examples are asynchronous and I forgot to change the variable in the open function.
+In this part, we used the Github API to return information about a github user after entering their username into the search bar. The given code below for the search bar would take an input from the search bar, and call the getGithubInfo function to retrieve from the API and return a JSON object, if the username is valid, with the GitHub information or, if the username is invalid, show an error message.
+
+In this code, first, after the event of the enter button being pressed in the search bar element happens, the getGithubInfo function is called and is passed whatever was in the searchbar before enter key was pressed. This function that was written sends a GET request using the passed value in the url for the Github API and returns that response from GET back to the event function. I found coding getGithubInfo difficult for a little bit because I kept trying to do it asynchronously and was confused about how to return a value. Most examples are asynchronous, and I forgot to change the variable in the open function.
+#
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/7.png"/><br/>
+
+Using the returned object which is parsed into JSON, if the username value exists in the JSON, the noSuchUser function is called. It empties or defaults/clears any elements in the three elements that require attention under id profile element, h2, class avatar, and class information. Then, it produces the following two visuals in a fade in, fade out animation. This animation took some time and was hard to achieve properly because I re-executed it many times to observe the fade in and fade out until it seemed okay and did not interfere with the readability of the text. It was also a little difficult to make sure the fade in/fade out was delayed and that the correct text faded in or faded out.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/3.png"/><br/>
-
-Using the returned object which is parsed into JSON, it the username value exists in the JSON, the noSuchUser function is called. It empties or defaults/clears any elements in the three elements that require attention under id profile element, h2, class avatar, and class information. Then, it produces the following two visuals in a fade in, fade out animation. This animation took some time and was hard to achieve properly because I re-executed it many times to observe the fade in and fade out until it seemed okay and did not interfere with the readability of the text. It was also a little difficult to make sure the fade in/fade out was delayed and that the correct text faded in or faded out.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/4.png"/><br/>
 #
