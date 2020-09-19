@@ -23,6 +23,8 @@ In this part, we used the Github API to return information about a github user a
 In this code, first, after the event of the enter button being pressed in the search bar element happens, the getGithubInfo function is called and is passed whatever was in the searchbar before enter key was pressed. This function that was written sends a GET request using the passed value in the url for the Github API and returns that response from GET back to the event function. I found coding getGithubInfo difficult for a little bit because I kept trying to do it asynchronously and was confused about how to return a value. Most examples are asynchronous, and I forgot to change the variable in the open function.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/7.png"/><br/>
+#
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/8.png"/><br/>
 
 Using the returned object which is parsed into JSON, if the username value exists in the JSON, the noSuchUser function is called. It empties or defaults/clears any elements in the three elements that require attention under id profile element, h2, class avatar, and class information. Then, it produces the following two visuals in a fade in, fade out animation. This animation took some time and was hard to achieve properly because I re-executed it many times to observe the fade in and fade out until it seemed okay and did not interfere with the readability of the text. It was also a little difficult to make sure the fade in/fade out was delayed and that the correct text faded in or faded out.
 #
