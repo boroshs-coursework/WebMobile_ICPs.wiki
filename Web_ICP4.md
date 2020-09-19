@@ -20,12 +20,12 @@ In the given code for the search bar, it would take a input as a github id and, 
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/3.png"/><br/>
 
-Using the returned object which is parsed into JSON, it the username value exists in the JSON, the noSuchUser function is called. It clears any elements in the three ones that require attention under id profile element, h2, class avatar, and class information. Then, it produces the following two visuals in a fade in, fade out animation.
+Using the returned object which is parsed into JSON, it the username value exists in the JSON, the noSuchUser function is called. It empties or defaults/clears any elements in the three elements that require attention under id profile element, h2, class avatar, and class information. Then, it produces the following two visuals in a fade in, fade out animation. This animation took some time and was hard to achieve properly because I re-executed it many times to observe the fade in and fade out until it seemed okay and did not interfere with the readability of the text. It was also a little difficult to make sure the fade in/fade out was delayed and that the correct text faded in or faded out.
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/4.png"/><br/>
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/5.png"/><br/>
 
-Finally, if username value exists in the JSON object, the showUser function is called and is passed the object. The API is used to access the different elements, name, id, avatar_url, and http_url.
+Finally, if username value exists in the JSON object, the showUser function is called and is passed the object. The API is used to access the different elements, name, id, avatar_url, and http_url. Some elements like a picure in the class avatar element and a link in the class information element were added. Finally, before running the code to post the information, clearSearch function was used
 #
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/6.png"/><br/>
