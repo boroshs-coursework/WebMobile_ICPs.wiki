@@ -1,17 +1,17 @@
-Video Link - https://youtu.be/juZXmWH3Gr8
+Video Link - https://youtu.be/
 ***
 
-# PART1: HOVER
-In this portion, Javascript was used to change one image to a different, preview image that the mouse was hovering over.
-
-Elements of the preview class (the smaller images) called upDate with the preview object (this) whenever the mouse would hover over these elements. In the upDate function, the inner html text and the background image url of the element with id image would be changed to values of the preview image. This is marked in red in the code.
-
-Next, the unDo function was called when the mouse was no longer detected over the preview class elements. unDo would change, in the id image element, the inner html back to the original text and the background image url back to being empty. This is marked in yellow in the code. Both of these were not difficult functions and demonstrated how to deal with Javascript objects.
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/1.png"/><br/>
+# PART1: COUNTDOWN
+aaaa
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/Oct132019.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/Oct132020.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/countdown-console.png"/><br/>
 #
 
-Here, it is shown that when you hover your mouse over each preview image, the text and image is changed in the preview box. Also, the big preview box goes back to normal when the mouse is elsewhere.
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/2.png"/><br/>
+aaaaaaa
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/clock-html.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/clock-ts.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/clock-countDownTo.png"/><br/>
 ***
 
 # PART2: GITHUB USER FINDER
@@ -29,4 +29,4 @@ A response without 200 status means the noSuchUser function is called. It first 
 #
 
 Finally, if the GET is successful, the showUser function is called and is passed the JSON object parsed from the response text. The API is used to find labels to access the different elements like name, id, avatar_url, and http_url in the JSON. Some elements like a picture in the class avatar element and a link in the class information element were added. Finally, before running the code to post the information, clearSearch function was used to empty/clear the places where these changes were added if an image was detected in tag h2 element, meaning a search had been performed. Without clearSearch, searching for valid github users would keeping adding and adding pictures, names, links, and ids to the page until the page is refreshed. I struggled a little with where to put the clearSearch to make sure information still showed up, but the components that involved accessing JSON and using jQuery to change and modify the h2, avatar, and information elements was simple.
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/6.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/Oct132019.png"/><br/>
