@@ -23,8 +23,8 @@ aaa
 
 aaa
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/todo-ht1ml-1.png"/><br/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/todo-ht1ml-2.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/todo-html-1.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP5/Documentation/todo-html-2.png"/><br/>
 #
 
 aaa
