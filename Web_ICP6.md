@@ -1,20 +1,27 @@
-Video Link - https://youtu.be/juZXmWH3Gr8
+Video Link - https://youtu.be/
 ***
 
-# PART1: HOVER
-In this portion, Javascript was used to change one image to a different, preview image that the mouse was hovering over.
+# RECIPE & RESTAURANT WEBPAGE USING API
 
-Elements of the preview class (the smaller images) called upDate with the preview object (this) whenever the mouse would hover over these elements. In the upDate function, the inner html text and the background image url of the element with id image would be changed to values of the preview image. This is marked in red in the code.
+In this ICP, we are tasked with making an Angular webpage that uses the EDAMAM and FourSquare APIs to present information about recipes for a user-inputted food and restaurants that sell the food nearby a user-inputted location, respectively. The page with the console output is shown below. My code sends a GET request to the APIs, collects specific information from the response, and puts them in arrays (printed in the console along with the user input). The array values are displayed in the template html using data binding. The files I worked on out of the given source code was **search-recipe.component.html** and **search-recipe.component.ts**, which are the API service files.
 
-Next, the unDo function was called when the mouse was no longer detected over the preview class elements. unDo would change, in the id image element, the inner html back to the original text and the background image url back to being empty. This is marked in yellow in the code. Both of these were not difficult functions and demonstrated how to deal with Javascript objects.
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP6/Documentation/webpage"/><br/>
+***
+
+# PART1: RECIPE API
+aaa
+
+aaa
+
+aaa
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/1.png"/><br/>
 #
 
-Here, it is shown that when you hover your mouse over each preview image, the text and image is changed in the preview box. Also, the big preview box goes back to normal when the mouse is elsewhere.
+aaa
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP4/Documentation/2.png"/><br/>
 ***
 
-# PART2: GITHUB USER FINDER
+# PART2: RESTAURANT API
 In this part, we used the Github API to return information about a github user after entering their username into the search bar. The given code below for the search bar would take an input from the search bar, and call the getGithubInfo function to retrieve from the API and return a JSON object, if the username is valid/produces the 200 status, with the GitHub information or, if the username is invalid, shows an error message.
 
 In this code (in the left image below), first, after the event of the enter button being pressed in the search bar element happens, the getGithubInfo function (in the right image below) is called and is passed whatever was in the searchbar before enter key was pressed. getGithubInfo sends a GET request using the passed value in the url for the Github API and returns that response from GET back to the event function. I found coding getGithubInfo difficult for a little bit because I kept trying to do it asynchronously and was confused about how to return a value. Most examples are asynchronous, and I forgot to change the variable in the open function from true to false (for the property is asynchronous) while I was making mistakes.
