@@ -40,4 +40,5 @@ I was pretty confident about doing the API request after the recipe API, but I h
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP6/Documentation/loc-ts.png"/><br/>
 
 Then, in the html template, the ngFor directive is used to iterate through the venueList array and display for each element the specific values we extracted.
+
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP6/Documentation/loc-html.png"/><br/>
