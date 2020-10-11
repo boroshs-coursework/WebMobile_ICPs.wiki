@@ -1,41 +1,24 @@
-Video Link - https://youtu.be/gbHGzJRDIyI
+Video Link - 
 ***
 
-# RECIPE & RESTAURANT WEBPAGE USING API
+SUMMARY: In this ICP, we add an update and delete functionality to the Library Management System code that we are given. For this, we add changes to **book.js**, **book-edit.component.ts**, and **book-edit.component.html** files. After I added functionality, I added some changes to various css and html files, so that I could change the background a little. I initially wanted to have a different background image for each page that was routed to, but I found that difficult to complete within the deadline. I would have been fun to add more style changes so I should consider completing the functionality on a separate day.
 
-In this ICP, we are tasked with making an Angular webpage that uses the EDAMAM and FourSquare APIs to present information about recipes for a user-inputted food and restaurants that sell the food nearby a user-inputted location, respectively. The page with the console output is shown below. My code sends a GET request to the APIs, collects specific information from the response, and puts them in arrays (printed in the console along with the user input). The array values are displayed in the template html using data binding. The files I worked on out of the given source code was **search-recipe.component.html** (from now on, html) and **search-recipe.component.ts** (from now on class file), which are the API service files.
+# PART1: ADD DELETE
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/.png"/><br/>
+For this part to work, we only had to add the following code in book.js under DELETE BOOK comment. This was a small and easy change to make and try out.
 
-Additionally, this code from the html file shown right below provides the form that the user uses to input the food and the location values.
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/route.png"/><br/>
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/.png"/><br/>
+The following are some screenshots showing that delete button works.
 
-Initially it was hard to figure out where everything went and even what files to edit. Eventually, I narrowed it down to these two files and was able to determine and write comments next to each portion of html or class code what it was for.
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/del1.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/del2.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/del3.png"/><br/>
 ***
 
-# PART1: RECIPE API
+# PART2: ADD UPDATE
 
-In this part I will explain the class file and html file components that deal with the recipe API. In the class file code below, its shows various variables that will hold values like the user input, the selected values of the GET response, imports, dependencies, and the user input variables. This is above the code for the getVenues function that sends the API requests after the user clicks submit on the above webpage/in the input html section shown.
-
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/.png"/><br/>
-
-This (below) is the getVenues code pertaining to the recipe API. If there is a user input, the html instance that is created above in the class file makes a GET request to the EDAMAM API using the keys and ids as well as the user input in the GET url. If a response is received, then specific values from the response are extracted and mapped to each element of the recipeList array. A failed response causes a alert window to pop up.
-
-It was a bit difficult to do the API request because I had never done it before, so I just did it in small parts until it worked.
-
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/.png"/><br/>
-
-Then, in the html template, the ngFor directive is used to iterate through the recipeList array and display for each element the specific values we extracted.
-
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/.png"/><br/>
-***
-
-# PART2: RESTAURANT API
-
-This is the getVenues code pertaining to the restaurant API. And it does similar things to the EDAMAM API, except the GET url and the extraction of the values from the response are different for the FourSquare API.
-
-I was pretty confident about doing the API request after the recipe API, but I had more trouble figuring out the url for the FourSquare API. Eventually, I just kept using the try it out function of the FourSquare Developer site and copy and pasted what worked into the class file. I kept experimenting with small parts until I had small successes and could move on. Finally, I also had a problem with accessing the JSON for the API responses because they were so nested I could not figure out how to get the values I needed. I just kept doing console.log until I got the correct values and they put it into the actual code.
+This 
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/.png"/><br/>
 
