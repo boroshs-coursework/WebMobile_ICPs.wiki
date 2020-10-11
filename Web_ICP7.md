@@ -14,6 +14,8 @@ The following are some screenshots showing that delete button works.
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/del1.png"/><br/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/del2.png"/><br/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/del3.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/del4.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/del5.png"/><br/>
 ***
 
 # PART2: ADD UPDATE
@@ -29,3 +31,5 @@ The following are some screenshots showing that update button works.
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/edit1.png"/><br/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/edit2.png"/><br/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/edit3.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/edit4.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/edit5.png"/><br/>
