@@ -18,10 +18,14 @@ The following are some screenshots showing that delete button works.
 
 # PART2: ADD UPDATE
 
-This 
+For this part to work, we had to add the following code in book.js under UPDATE BOOK comment. We also had to add code to the book-edit.component.ts and book-edit.component.html files. The code for these was highly similar to the book-create.component.ts and book-create.component.html files respectively. For the html file, I created a form to accept the updated book info. In the class file, the form was initially populated with the "old" book info using the api getBook service and the updated values were applied using setValue. Both of the getBook and setValue was done in ngOnInit. Finally, there was an additional method onFormSubmit which uses the api updateBook service to update these values in the database. The book.js and html portions were easy. I only had a little trouble with the ts file portion.
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/route.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/html.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/ts.png"/><br/>
 
-Then, in the html template, the ngFor directive is used to iterate through the venueList array and display for each element the specific values we extracted.
+The following are some screenshots showing that update button works.
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/edit1.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/edit2.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Web/Web_ICP7/Documentation/edit3.png"/><br/>
