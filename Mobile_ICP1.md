@@ -3,9 +3,8 @@ Video Link - https://youtu.be/tNJtsBQgoLM
 
 SUMMARY: In this ICP, we learned how to code and execute a simple Android application in Android studio. The goal of the app was a simple login app where you would login from one view called main (and be alerted of empty fields or invalid fields) and be taken to another view called home. Clicking the login button would take you to home and clicking the log out button would take you to main. The project structure is shown below. The most important files were the .xml files that determined how the GUIs looked and the .java files that determined how the logic of the buttons, alerts, and view changes would work. The App Manifest also pictured here specifies that app's activities and services, among other things.
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/structure.png" width="128"/>
-
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/manifest.png" width="128"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/structure.png" width="328"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/manifest.png" width="328"/>
 ***
 
 ## PART1: MAIN (Login Page)
