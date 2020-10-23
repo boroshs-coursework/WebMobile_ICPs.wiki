@@ -1,4 +1,4 @@
-Video Link - https://youtu.be/uurfQUvvPMQ
+Video Link - https://youtu.be/tNJtsBQgoLM
 ***
 
 SUMMARY: In this ICP, we add an update and delete functionality to the Library Management System code that we are given. For this, we add changes to **book.js**, **book-edit.component.ts**, and **book-edit.component.html** files. After I added functionality, I added some changes to various css and html files, so that I could change the background a little. I initially wanted to have a different background image for each page that was routed to, but I found that difficult to complete within the deadline. I would have been fun to add more style changes so I should consider completing the functionality on a separate day.
