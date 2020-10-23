@@ -32,7 +32,7 @@ When I set up the main UI, I also actually set up the home UI. I put a button ye
 
 I executed all the files above including the GUI and the logic, and I got to see my app work in the emulator (screenshots below). One of the main problems with this was that the emulator takes a lot of time to start up and it uses up a lot of your computer's RAM. It made frequently checking the output of changes to the GUI after small style changes a bit difficult. Where I mentioned that I tried to overlap pictures in home UI was unsuccessful. The app still functions correctly. The screenshots below show all the functions of the app.
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/main.png" width="48"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/alert1.png" width="48"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/alert2.png" width="48"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/home.png" width="48"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/main.png" width="78"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/alert1.png" width="78"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/alert2.png" width="78"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/home.png" width="78"/>
