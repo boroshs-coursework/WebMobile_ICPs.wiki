@@ -42,7 +42,7 @@ Video link - https://youtu.be/8KufMmaE0bE
 
 ## PART3: EMAIL (Email Client Page)
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/sendEmail.png" width="425"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/sendEmail.png" width="425"/><br/>
 
 ***
 
