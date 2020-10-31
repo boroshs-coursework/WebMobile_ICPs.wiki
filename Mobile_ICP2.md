@@ -4,7 +4,6 @@ Video link - https://youtu.be/8KufMmaE0bE
 
 ## SUMMARY: THE APP
 
-
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/projectStruct.png" width="170"/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appIcon.png" width="170"/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appLow.png" width="170"/>
@@ -21,33 +20,29 @@ Video link - https://youtu.be/8KufMmaE0bE
 
 ## PART1: MAIN (Ordering Page)
 
-Text
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/mainUI.png" width="425"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/mainJava.png" width="425"/><br/>
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/mainUI.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/manifest.png" width="425"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/subimtOrder.png" width="425"/><br/>
 
-Text
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/getOrderSummaryMessage.png" width="425"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/calculatePrice.png" width="425"/><br/>
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/getOrderSummaryMessage.png" width="250"/><br/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/calculatePrice.png" width="250"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/stringRes.png" width="425"/><br/>
+
 ***
 
 ## PART2: SUMMARY (Order Summary Page)
 
-Text
-
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/homeUI.png"/><br/>
-
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/homejava.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/summaryUI.png" width="425"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/summaryJava.png" width="425"/><br/>
 
 ***
 
 ## PART3: EMAIL (Email Client Page)
 
-Text
-
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/homeUI.png"/><br/>
-
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/homejava.png"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP1/Documentation/sendEmail.png" width="425"/><br/>
 
 ***
 
