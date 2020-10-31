@@ -5,17 +5,17 @@ Video link - https://youtu.be/8KufMmaE0bE
 ## SUMMARY: THE APP
 
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/projectStruct.png" width="128"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appIcon.png" width="128"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appLow.png" width="128"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appHigh.png" width="128"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appMain.png" width="128"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/projectStruct.png" width="150"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appIcon.png" width="150"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appLow.png" width="150"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appHigh.png" width="150"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appMain.png" width="150"/><br/>
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appSummary.png" width="128"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appGoToOrder.png" width="128"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appEmailErr.png" width="128"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appEmail1.png" width="128"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appEmail2.png" width="128"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appSummary.png" width="150"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appGoToOrder.png" width="150"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appEmailErr.png" width="150"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appEmail1.png" width="150"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP2/Documentation/appEmail2.png" width="150"/><br/>
 
 ***
 
