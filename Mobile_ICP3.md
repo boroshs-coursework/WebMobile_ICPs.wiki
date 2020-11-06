@@ -4,8 +4,8 @@ Video link - https://youtu.be/8KufMmaE0bE
 
 ## SUMMARY: THE APP
 
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/equake_activity.png" width="425"/>
-<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/equake_uri.png" width="425"/><br/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/equake_activity.png" width="170"/>
+<img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/equake_uri.png" width="170"/><br/>
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/emailCheck_app.png" width="215"/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/emailCheck_email.png" width="215"/>
