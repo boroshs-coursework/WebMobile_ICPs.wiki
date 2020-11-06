@@ -64,7 +64,7 @@ Done in QueryUtils.java
 
 Done in EarthquakeActivity.java
 
-
+Added an implicit intent to launch a browser page looking up the URL associated with the Earthquake object/list item. If the intent does not work, I use Toast and the log to send a message.
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo4.png" width="425"/><br/>
 
@@ -74,6 +74,6 @@ Done in EarthquakeActivity.java
 
 Done in AndroidManifest.xml
 
-
+Just added one line to be able to make network calls and use API.
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo5.png" width="425"/><br/>
