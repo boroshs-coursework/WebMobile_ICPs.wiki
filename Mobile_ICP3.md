@@ -4,14 +4,22 @@ Video link - https://youtu.be/
 
 ## SUMMARY: THE APP
 
+In this ICP, we make an app that has a scrollable list of earthquakes in the Main Acitivy with information for each earthquake taken from an API. If an earthquake list item is clicked, there is a redirect to a browser window that contains more information about the earthquake. This was in general an easy ICP that caused little problem. If it had to be made easier, the relevant todo items #1-3 in the ICP could point out specific functions not mentioned directly in the lesson that would be needed for the string and JSON operations, which is where I got a little stuck looking up information.
+
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/equake_activity.png" width="170"/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/equake_uri.png" width="170"/><br/>
+
+Below is the structure of the project along with the Earthquake class file describing an Earthquake object (used for each item in the list).
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/moreSS/proj_struct.png" width="425"/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/moreSS/earthquake.png" width="425"/><br/>
 
+The Main Activity, EarthquakeActivity uses an AsyncTask to make a network call to the API to get the earthquake info/Earthquake objects (by calling queryUtils) for a given URL and to update the user interface with that data and an Adapter.
+
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/moreSS/earthquakeActivity.png" width="425"/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/moreSS/queryUtils.png" width="425"/><br/>
+
+An Adapter takes content from the Earthquakes list and converts each item into a view that is placed in the group view ListView, which displays it as a scrollable list.
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/moreSS/earthquakeAdapter1.png" width="425"/>
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/moreSS/earthquakeAdapter2.png" width="425"/><br/>
