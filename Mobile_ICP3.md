@@ -34,7 +34,7 @@ An Adapter takes content from the Earthquakes list and converts each item into a
 
 Done in QueryUtils.java
 
-
+I make a new URL object and use HttpURLConnection object to make a GET request to it. I send a message to log if the response for the request was not successful AKA 200.
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo1.png" width="425"/><br/>
 
@@ -44,7 +44,7 @@ Done in QueryUtils.java
 
 Done in QueryUtils.java
 
-
+I take information from the open URL Connection as a stream and add each line of information to a StringBuilder object. I store the StringBuilder as a string.
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo2.png" width="425"/><br/>
 
@@ -54,7 +54,7 @@ Done in QueryUtils.java
 
 Done in QueryUtils.java
 
-
+I turn the string into a JSON object and for each earthquake, I parse the Earthquake object/list item values by using the API documentation. All the earthquakes are in "features" and each earthquake has the needed values in "properties". I use the values to make the Earthquake objects and add them to a List that is returned.
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo3.png" width="425"/><br/>
 
