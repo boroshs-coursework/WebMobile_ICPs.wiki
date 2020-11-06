@@ -32,11 +32,19 @@ An Adapter takes content from the Earthquakes list and converts each item into a
 
 #### TODO1: Create a URL from the requestUrl string and make a GET request to it.
 
+Done in QueryUtils.java
+
+
+
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo1.png" width="425"/><br/>
 
 ***
 
 #### TODO2: Read from the Url Connection and store it as a string(jsonResponse).
+
+Done in QueryUtils.java
+
+
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo2.png" width="425"/><br/>
 
@@ -44,16 +52,28 @@ An Adapter takes content from the Earthquakes list and converts each item into a
 
 #### TODO3: Parse the jsonResponse string obtained in step 2 above into JSONObject to extract the values of "mag","place","time","url"for every earth quake and create corresponding Earthquake objects with them. Add each earthquake object to the list(earthquakes) and return it.
 
+Done in QueryUtils.java
+
+
+
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo3.png" width="425"/><br/>
 
 ***
 
 #### TODO4: Create a new intent to view the earthquake URI. Send the intent to launch a new activity.
 
+Done in EarthquakeActivity.java
+
+
+
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo4.png" width="425"/><br/>
 
 ***
 
 #### TODO5: Add internet permission.
+
+Done in AndroidManifest.xml
+
+
 
 <img src="https://github.com/boroshs/WebMobile_ICPs/blob/master/Fall2020_Mobile/Mobile_ICP3/Documentation/todo5.png" width="425"/><br/>
